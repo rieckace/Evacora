@@ -1,0 +1,14 @@
+{
+  "name": "evacora-digital-twin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline, discrete multi-agent evacuation simulation research prototype",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "benchmark": "node benchmark.js",
+    "start": "python -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
