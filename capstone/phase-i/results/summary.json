@@ -1,0 +1,32 @@
+[
+  {
+    "policy": "shortest",
+    "trials": 30,
+    "completed": 12,
+    "successRate": 94.83333333333333,
+    "meanExposure": 9.743437037037033,
+    "meanWait": 19.85433333333333,
+    "meanCompleteTime": 72.08333333333333,
+    "meanRouteMs": 0.04242641444713986
+  },
+  {
+    "policy": "risk",
+    "trials": 30,
+    "completed": 12,
+    "successRate": 95.06666666666666,
+    "meanExposure": 9.2544,
+    "meanWait": 19.49266666666667,
+    "meanCompleteTime": 88.75,
+    "meanRouteMs": 0.047397189611969766
+  },
+  {
+    "policy": "adaptive",
+    "trials": 30,
+    "completed": 12,
+    "successRate": 98.43333333333334,
+    "meanExposure": 3.1209185185185175,
+    "meanWait": 9.749999999999998,
+    "meanCompleteTime": 76.25,
+    "meanRouteMs": 0.05370817666390885
+  }
+]

@@ -49,3 +49,9 @@ The GCN processes the spatial dependencies and hazard propagation, passing an en
 ## 📜 Acknowledgements
 
 I would like to express my sincere gratitude to the NSTC IIPP program and my advisors in Taiwan for providing this incredible research opportunity, guidance, and resources throughout this internship.
+
+## Evacora undergraduate capstone extension
+
+The original IIPP research above remains unchanged. This independent capstone extension is a synthetic research simulator, not a validated emergency-response system.
+
+- [Phase I — offline graph simulation and benchmark](capstone/phase-i/README.md)

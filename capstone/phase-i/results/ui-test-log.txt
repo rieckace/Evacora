@@ -1,0 +1,2 @@
+Browser smoke test: NOT EXECUTED. The execution workspace's Chromium launcher is present, but its browser binary (/usr/lib/chromium/chromium) is missing. No browser-rendering pass is claimed. The optional Playwright smoke script can be run on a machine with a working Chromium installation. JavaScript syntax checks and engine tests passed.
+Two UI logic tests with mocked DOM/canvas passed; they are not actual browser tests.
