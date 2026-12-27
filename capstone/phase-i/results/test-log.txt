@@ -1,0 +1,31 @@
+
+> evacora-digital-twin@1.0.0 test
+> node --test tests/*.test.js
+
+✔ invalid layouts and config rejected (3.149532ms)
+✔ walls do not create graph edges and diagonal edges excluded (1.589704ms)
+✔ Dijkstra field finds known shortest distance (1.353473ms)
+✔ blocked cells removed (0.426755ms)
+✔ restricted route excludes standard exit and stairs (0.651875ms)
+✔ risk weighting chooses safe alternative (0.631016ms)
+✔ congestion weighting changes next choice (1.057601ms)
+✔ identical seeds reproduce placements across policies (13.75984ms)
+✔ same seed reproduces logical metrics and curve (105.536747ms)
+✔ occupant conservation and no entry into blocked cells (43.23132ms)
+✔ unreachable occupants are not mislabeled evacuated (0.720182ms)
+✔ restricted occupants never enter stairs (38.211181ms)
+✔ event schedule blocks target (0.360582ms)
+✔ zero hazard gives zero exposure (0.609346ms)
+✔ benchmark runs all policy and seed pairs (4.106295ms)
+✔ exports provenance and actual observations (0.842942ms)
+✔ CSV quotes layout strings and nulls (0.313856ms)
+✔ UI startup, step, finish and storage using DOM contract (172.307126ms)
+✔ UI editor save, theme switch and paired benchmark using DOM contract (147.643616ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 551.226362
