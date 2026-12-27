@@ -55,3 +55,4 @@ I would like to express my sincere gratitude to the NSTC IIPP program and my adv
 The original IIPP research above remains unchanged. This independent capstone extension is a synthetic research simulator, not a validated emergency-response system.
 
 - [Phase I — offline graph simulation and benchmark](capstone/phase-i/README.md)
+- [Phase II — full-stack research lab with trained GCN and Double DQN](capstone/phase-ii/README.md)
