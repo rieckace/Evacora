@@ -1,0 +1,203 @@
+{
+  "warning": "Intervals summarize resampled layout-seed pairs only; shared layout families and synthetic data limit generalization. No hypothesis significance claim.",
+  "effects": [
+    {
+      "policy": "risk",
+      "baseline": "shortest",
+      "metric": "success_rate",
+      "mean_paired_difference": 0.10416666666666667,
+      "descriptive_bootstrap_interval_95": [
+        -0.5729166666666666,
+        0.625
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "risk",
+      "baseline": "shortest",
+      "metric": "mean_exposure",
+      "mean_paired_difference": -0.4771267347260923,
+      "descriptive_bootstrap_interval_95": [
+        -0.837225114149381,
+        -0.06907624293683802
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "risk",
+      "baseline": "shortest",
+      "metric": "mean_wait",
+      "mean_paired_difference": 0.04739583333333334,
+      "descriptive_bootstrap_interval_95": [
+        -0.36407552083333333,
+        0.5151171875
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "adaptive",
+      "baseline": "shortest",
+      "metric": "success_rate",
+      "mean_paired_difference": 2.96875,
+      "descriptive_bootstrap_interval_95": [
+        1.6666666666666667,
+        4.427083333333333
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "adaptive",
+      "baseline": "shortest",
+      "metric": "mean_exposure",
+      "mean_paired_difference": -2.540856480543152,
+      "descriptive_bootstrap_interval_95": [
+        -3.5884129033202767,
+        -1.5859190539887398
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "adaptive",
+      "baseline": "shortest",
+      "metric": "mean_wait",
+      "mean_paired_difference": -4.2515624999999995,
+      "descriptive_bootstrap_interval_95": [
+        -5.571927083333333,
+        -3.0384895833333334
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "gcn",
+      "baseline": "shortest",
+      "metric": "success_rate",
+      "mean_paired_difference": 3.9583333333333335,
+      "descriptive_bootstrap_interval_95": [
+        2.2395833333333335,
+        5.78125
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "gcn",
+      "baseline": "shortest",
+      "metric": "mean_exposure",
+      "mean_paired_difference": -3.2267361101238445,
+      "descriptive_bootstrap_interval_95": [
+        -4.444457825287511,
+        -2.044744646004134
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "gcn",
+      "baseline": "shortest",
+      "metric": "mean_wait",
+      "mean_paired_difference": -5.222916666666666,
+      "descriptive_bootstrap_interval_95": [
+        -6.746432291666667,
+        -3.753619791666667
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "gcn",
+      "baseline": "adaptive",
+      "metric": "success_rate",
+      "mean_paired_difference": 0.9895833333333334,
+      "descriptive_bootstrap_interval_95": [
+        0.4166666666666667,
+        1.6145833333333333
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "gcn",
+      "baseline": "adaptive",
+      "metric": "mean_exposure",
+      "mean_paired_difference": -0.685879629580692,
+      "descriptive_bootstrap_interval_95": [
+        -1.1059827109993057,
+        -0.2991207326807488
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "gcn",
+      "baseline": "adaptive",
+      "metric": "mean_wait",
+      "mean_paired_difference": -0.9713541666666666,
+      "descriptive_bootstrap_interval_95": [
+        -1.4713802083333334,
+        -0.49059895833333317
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "ddqn",
+      "baseline": "shortest",
+      "metric": "success_rate",
+      "mean_paired_difference": 3.75,
+      "descriptive_bootstrap_interval_95": [
+        2.1875,
+        5.417968750000005
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "ddqn",
+      "baseline": "shortest",
+      "metric": "mean_exposure",
+      "mean_paired_difference": -3.0153790501363495,
+      "descriptive_bootstrap_interval_95": [
+        -4.199909575616693,
+        -1.8790169275660444
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "ddqn",
+      "baseline": "shortest",
+      "metric": "mean_wait",
+      "mean_paired_difference": -5.0406249999999995,
+      "descriptive_bootstrap_interval_95": [
+        -6.4971484375,
+        -3.6671484375000003
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "ddqn",
+      "baseline": "adaptive",
+      "metric": "success_rate",
+      "mean_paired_difference": 0.78125,
+      "descriptive_bootstrap_interval_95": [
+        0.20833333333333334,
+        1.40625
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "ddqn",
+      "baseline": "adaptive",
+      "metric": "mean_exposure",
+      "mean_paired_difference": -0.47452256959319744,
+      "descriptive_bootstrap_interval_95": [
+        -0.8576208040297691,
+        -0.09177155697036754
+      ],
+      "pairs": 24
+    },
+    {
+      "policy": "ddqn",
+      "baseline": "adaptive",
+      "metric": "mean_wait",
+      "mean_paired_difference": -0.7890625,
+      "descriptive_bootstrap_interval_95": [
+        -1.2411588541666667,
+        -0.3270703125
+      ],
+      "pairs": 24
+    }
+  ]
+}

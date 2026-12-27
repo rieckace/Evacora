@@ -1,0 +1,1252 @@
+{
+  "architecture": {
+    "gcn": "GCNConv 8\u219224\u219216 + sigmoid head",
+    "ddqn": "MLP 8\u219248\u219248\u21924; replay + target network"
+  },
+  "dataset": {
+    "train_seed_range": [
+      100,
+      111
+    ],
+    "validation_seed_range": [
+      500,
+      503
+    ],
+    "test_seed_range": [
+      1000,
+      1003
+    ],
+    "train_graphs": 725,
+    "validation_graphs": 255,
+    "test_graphs": 285,
+    "horizon_ticks": 3
+  },
+  "gcn_epochs": [
+    {
+      "epoch": 1,
+      "weighted_mse": 0.08284726863742241,
+      "mae": 0.0569911003112793,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.5677028298377991,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 2,
+      "weighted_mse": 0.018520373370131998,
+      "mae": 0.04716105759143829,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.29669737815856934,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 3,
+      "weighted_mse": 0.014278751652932069,
+      "mae": 0.04456187039613724,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.28921422362327576,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 4,
+      "weighted_mse": 0.013479518093413016,
+      "mae": 0.041138906031847,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.2906796336174011,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 5,
+      "weighted_mse": 0.013227313905801685,
+      "mae": 0.039921749383211136,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.27846652269363403,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 6,
+      "weighted_mse": 0.012942413192578271,
+      "mae": 0.03656024485826492,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.27921774983406067,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 7,
+      "weighted_mse": 0.012421545980986758,
+      "mae": 0.037477366626262665,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.2568046748638153,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 8,
+      "weighted_mse": 0.01175274312511453,
+      "mae": 0.034943558275699615,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.2548200488090515,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 9,
+      "weighted_mse": 0.01125235928482086,
+      "mae": 0.03357057273387909,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.2665313482284546,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 10,
+      "weighted_mse": 0.010989846348701442,
+      "mae": 0.03250417858362198,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.2576601505279541,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 11,
+      "weighted_mse": 0.010528732888919652,
+      "mae": 0.03505604714155197,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.23890486359596252,
+      "walkable_nodes": 44744
+    },
+    {
+      "epoch": 12,
+      "weighted_mse": 0.010194690653779467,
+      "mae": 0.030136259272694588,
+      "persistence_mae": 0.025858215987682343,
+      "congested_node_mae": 0.2604796588420868,
+      "walkable_nodes": 44744
+    }
+  ],
+  "gcn_test": {
+    "mae": 0.030964067205786705,
+    "persistence_mae": 0.026677558198571205,
+    "congested_node_mae": 0.2319122850894928,
+    "walkable_nodes": 50192
+  },
+  "ddqn_episodes": [
+    {
+      "episode": 1,
+      "seed": 2000,
+      "reward": 3.250547615730338,
+      "epsilon": 1.0,
+      "loss": null,
+      "actions": [
+        5,
+        2,
+        5,
+        8
+      ],
+      "success_rate": 95.71428571428571
+    },
+    {
+      "episode": 2,
+      "seed": 2001,
+      "reward": 4.415312497700798,
+      "epsilon": 0.984375,
+      "loss": null,
+      "actions": [
+        4,
+        2,
+        4,
+        10
+      ],
+      "success_rate": 96.875
+    },
+    {
+      "episode": 3,
+      "seed": 2002,
+      "reward": 6.793273803980221,
+      "epsilon": 0.96875,
+      "loss": null,
+      "actions": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 4,
+      "seed": 2003,
+      "reward": 7.106235629571923,
+      "epsilon": 0.953125,
+      "loss": null,
+      "actions": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 5,
+      "seed": 2004,
+      "reward": 5.886210041881526,
+      "epsilon": 0.9375,
+      "loss": 0.27895135680834454,
+      "actions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 6,
+      "seed": 2005,
+      "reward": 4.091147180023036,
+      "epsilon": 0.921875,
+      "loss": 0.2416546441614628,
+      "actions": [
+        6,
+        3,
+        5,
+        6
+      ],
+      "success_rate": 98.7012987012987
+    },
+    {
+      "episode": 7,
+      "seed": 2006,
+      "reward": 0.42839285597870425,
+      "epsilon": 0.90625,
+      "loss": 0.14236606173217298,
+      "actions": [
+        7,
+        5,
+        4,
+        4
+      ],
+      "success_rate": 92.85714285714286
+    },
+    {
+      "episode": 8,
+      "seed": 2007,
+      "reward": 3.1488818524414763,
+      "epsilon": 0.890625,
+      "loss": 0.07205115575343371,
+      "actions": [
+        4,
+        9,
+        3,
+        4
+      ],
+      "success_rate": 97.46835443037975
+    },
+    {
+      "episode": 9,
+      "seed": 2008,
+      "reward": 6.141196071948637,
+      "epsilon": 0.875,
+      "loss": 0.04409329639747739,
+      "actions": [
+        4,
+        5,
+        2,
+        5
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 10,
+      "seed": 2009,
+      "reward": 7.585370370335877,
+      "epsilon": 0.859375,
+      "loss": 0.04947828749815623,
+      "actions": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 11,
+      "seed": 2010,
+      "reward": 7.160242423457855,
+      "epsilon": 0.84375,
+      "loss": 0.16067404051621756,
+      "actions": [
+        4,
+        2,
+        6,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 12,
+      "seed": 2011,
+      "reward": 6.271581188446055,
+      "epsilon": 0.828125,
+      "loss": 0.05357623938471079,
+      "actions": [
+        2,
+        3,
+        9,
+        6
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 13,
+      "seed": 2012,
+      "reward": 7.43075757517056,
+      "epsilon": 0.8125,
+      "loss": 0.03758912533521652,
+      "actions": [
+        0,
+        5,
+        2,
+        1
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 14,
+      "seed": 2013,
+      "reward": 5.538947365545391,
+      "epsilon": 0.796875,
+      "loss": 0.04790289578959346,
+      "actions": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "success_rate": 98.24561403508773
+    },
+    {
+      "episode": 15,
+      "seed": 2014,
+      "reward": -3.164573650792847,
+      "epsilon": 0.78125,
+      "loss": 0.060145123209804294,
+      "actions": [
+        6,
+        4,
+        4,
+        6
+      ],
+      "success_rate": 89.53488372093024
+    },
+    {
+      "episode": 16,
+      "seed": 2015,
+      "reward": 6.815746264973126,
+      "epsilon": 0.765625,
+      "loss": 0.09165368628289018,
+      "actions": [
+        4,
+        2,
+        3,
+        5
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 17,
+      "seed": 2016,
+      "reward": 4.725549240409907,
+      "epsilon": 0.75,
+      "loss": 0.04575431840494275,
+      "actions": [
+        4,
+        2,
+        7,
+        7
+      ],
+      "success_rate": 97.72727272727273
+    },
+    {
+      "episode": 18,
+      "seed": 2017,
+      "reward": 0.04549808226440222,
+      "epsilon": 0.734375,
+      "loss": 0.040690446738153696,
+      "actions": [
+        3,
+        6,
+        4,
+        7
+      ],
+      "success_rate": 91.95402298850574
+    },
+    {
+      "episode": 19,
+      "seed": 2018,
+      "reward": 6.9397222215072665,
+      "epsilon": 0.71875,
+      "loss": 0.039826729758219284,
+      "actions": [
+        2,
+        5,
+        4,
+        0
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 20,
+      "seed": 2019,
+      "reward": 3.8767647053710386,
+      "epsilon": 0.703125,
+      "loss": 0.06352977231144905,
+      "actions": [
+        2,
+        7,
+        6,
+        5
+      ],
+      "success_rate": 96.07843137254902
+    },
+    {
+      "episode": 21,
+      "seed": 2020,
+      "reward": 3.444848479810876,
+      "epsilon": 0.6875,
+      "loss": 0.04209461128339172,
+      "actions": [
+        8,
+        6,
+        2,
+        4
+      ],
+      "success_rate": 96.96969696969697
+    },
+    {
+      "episode": 22,
+      "seed": 2021,
+      "reward": 4.970295353741678,
+      "epsilon": 0.671875,
+      "loss": 0.035278419964015484,
+      "actions": [
+        5,
+        8,
+        3,
+        4
+      ],
+      "success_rate": 97.46835443037975
+    },
+    {
+      "episode": 23,
+      "seed": 2022,
+      "reward": 7.245119045063454,
+      "epsilon": 0.65625,
+      "loss": 0.038224349496886134,
+      "actions": [
+        2,
+        2,
+        0,
+        4
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 24,
+      "seed": 2023,
+      "reward": 7.576979166395031,
+      "epsilon": 0.640625,
+      "loss": 0.04301827400922775,
+      "actions": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 25,
+      "seed": 2024,
+      "reward": 4.579199999652307,
+      "epsilon": 0.625,
+      "loss": 0.04038380216807127,
+      "actions": [
+        3,
+        5,
+        3,
+        9
+      ],
+      "success_rate": 97.33333333333333
+    },
+    {
+      "episode": 26,
+      "seed": 2025,
+      "reward": -10.805337077981969,
+      "epsilon": 0.609375,
+      "loss": 0.056994468159973624,
+      "actions": [
+        11,
+        1,
+        3,
+        5
+      ],
+      "success_rate": 79.7752808988764
+    },
+    {
+      "episode": 27,
+      "seed": 2026,
+      "reward": 7.583459119157128,
+      "epsilon": 0.59375,
+      "loss": 0.051165559142827985,
+      "actions": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 28,
+      "seed": 2027,
+      "reward": 7.559148148134351,
+      "epsilon": 0.578125,
+      "loss": 0.05501256404178483,
+      "actions": [
+        0,
+        4,
+        0,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 29,
+      "seed": 2028,
+      "reward": -1.2849193568665904,
+      "epsilon": 0.5625,
+      "loss": 0.04898544056341052,
+      "actions": [
+        2,
+        8,
+        1,
+        9
+      ],
+      "success_rate": 90.3225806451613
+    },
+    {
+      "episode": 30,
+      "seed": 2029,
+      "reward": 2.5330208323243997,
+      "epsilon": 0.546875,
+      "loss": 0.05143933016806841,
+      "actions": [
+        4,
+        8,
+        7,
+        1
+      ],
+      "success_rate": 95.0
+    },
+    {
+      "episode": 31,
+      "seed": 2030,
+      "reward": 5.766532258800558,
+      "epsilon": 0.53125,
+      "loss": 0.059285201504826544,
+      "actions": [
+        2,
+        5,
+        7,
+        6
+      ],
+      "success_rate": 98.38709677419355
+    },
+    {
+      "episode": 32,
+      "seed": 2031,
+      "reward": 5.035913976276472,
+      "epsilon": 0.515625,
+      "loss": 0.05298813236877322,
+      "actions": [
+        0,
+        8,
+        8,
+        4
+      ],
+      "success_rate": 98.38709677419355
+    },
+    {
+      "episode": 33,
+      "seed": 2032,
+      "reward": 1.5939460692231477,
+      "epsilon": 0.5,
+      "loss": 0.04829150531440973,
+      "actions": [
+        1,
+        8,
+        9,
+        2
+      ],
+      "success_rate": 94.11764705882354
+    },
+    {
+      "episode": 34,
+      "seed": 2033,
+      "reward": 7.620312499126885,
+      "epsilon": 0.484375,
+      "loss": 0.04159806072711945,
+      "actions": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 35,
+      "seed": 2034,
+      "reward": 6.200425527099757,
+      "epsilon": 0.46875,
+      "loss": 0.04441685216235263,
+      "actions": [
+        2,
+        5,
+        4,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 36,
+      "seed": 2035,
+      "reward": 7.342692307692307,
+      "epsilon": 0.453125,
+      "loss": 0.045587879206453054,
+      "actions": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 37,
+      "seed": 2036,
+      "reward": 4.523068180167202,
+      "epsilon": 0.4375,
+      "loss": 0.05201891977339983,
+      "actions": [
+        5,
+        6,
+        3,
+        6
+      ],
+      "success_rate": 97.72727272727273
+    },
+    {
+      "episode": 38,
+      "seed": 2037,
+      "reward": 5.562901954268709,
+      "epsilon": 0.421875,
+      "loss": 0.055699418671429156,
+      "actions": [
+        0,
+        8,
+        7,
+        5
+      ],
+      "success_rate": 98.82352941176471
+    },
+    {
+      "episode": 39,
+      "seed": 2038,
+      "reward": 6.090382876497868,
+      "epsilon": 0.40625,
+      "loss": 0.045846865884959696,
+      "actions": [
+        2,
+        5,
+        12,
+        1
+      ],
+      "success_rate": 98.64864864864865
+    },
+    {
+      "episode": 40,
+      "seed": 2039,
+      "reward": 5.668865730349596,
+      "epsilon": 0.390625,
+      "loss": 0.03817025576718151,
+      "actions": [
+        2,
+        8,
+        8,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 41,
+      "seed": 2040,
+      "reward": 2.237577772483727,
+      "epsilon": 0.375,
+      "loss": 0.04814734645187855,
+      "actions": [
+        3,
+        3,
+        9,
+        5
+      ],
+      "success_rate": 94.66666666666667
+    },
+    {
+      "episode": 42,
+      "seed": 2041,
+      "reward": -1.0897652621074037,
+      "epsilon": 0.359375,
+      "loss": 0.050015028472989796,
+      "actions": [
+        11,
+        6,
+        0,
+        3
+      ],
+      "success_rate": 91.54929577464789
+    },
+    {
+      "episode": 43,
+      "seed": 2042,
+      "reward": 5.582439604573278,
+      "epsilon": 0.34375,
+      "loss": 0.04130426337942481,
+      "actions": [
+        1,
+        6,
+        9,
+        4
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 44,
+      "seed": 2043,
+      "reward": -0.08843496940484896,
+      "epsilon": 0.328125,
+      "loss": 0.05042308513075113,
+      "actions": [
+        3,
+        4,
+        8,
+        5
+      ],
+      "success_rate": 93.90243902439025
+    },
+    {
+      "episode": 45,
+      "seed": 2044,
+      "reward": 7.111512820006564,
+      "epsilon": 0.3125,
+      "loss": 0.05111601796339859,
+      "actions": [
+        2,
+        3,
+        1,
+        5
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 46,
+      "seed": 2045,
+      "reward": 5.595562011417609,
+      "epsilon": 0.296875,
+      "loss": 0.04185479143634439,
+      "actions": [
+        2,
+        1,
+        11,
+        6
+      ],
+      "success_rate": 98.83720930232558
+    },
+    {
+      "episode": 47,
+      "seed": 2046,
+      "reward": 7.109479163586512,
+      "epsilon": 0.28125,
+      "loss": 0.04274955498320716,
+      "actions": [
+        0,
+        4,
+        1,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 48,
+      "seed": 2047,
+      "reward": 4.84138888303755,
+      "epsilon": 0.265625,
+      "loss": 0.044061617087572814,
+      "actions": [
+        7,
+        3,
+        2,
+        8
+      ],
+      "success_rate": 98.48484848484848
+    },
+    {
+      "episode": 49,
+      "seed": 2048,
+      "reward": 7.1108124992665855,
+      "epsilon": 0.25,
+      "loss": 0.04443016116108213,
+      "actions": [
+        0,
+        6,
+        0,
+        1
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 50,
+      "seed": 2049,
+      "reward": 5.415722219050553,
+      "epsilon": 0.234375,
+      "loss": 0.0416484490968287,
+      "actions": [
+        1,
+        9,
+        6,
+        4
+      ],
+      "success_rate": 98.33333333333333
+    },
+    {
+      "episode": 51,
+      "seed": 2050,
+      "reward": 3.275080315308221,
+      "epsilon": 0.21875,
+      "loss": 0.04488986022770405,
+      "actions": [
+        2,
+        2,
+        8,
+        8
+      ],
+      "success_rate": 96.3855421686747
+    },
+    {
+      "episode": 52,
+      "seed": 2051,
+      "reward": 3.295833330628062,
+      "epsilon": 0.203125,
+      "loss": 0.04059277335181832,
+      "actions": [
+        5,
+        7,
+        7,
+        1
+      ],
+      "success_rate": 95.71428571428571
+    },
+    {
+      "episode": 53,
+      "seed": 2052,
+      "reward": 7.2236885217198585,
+      "epsilon": 0.1875,
+      "loss": 0.04188262391835451,
+      "actions": [
+        3,
+        0,
+        0,
+        5
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 54,
+      "seed": 2053,
+      "reward": 5.611708858366345,
+      "epsilon": 0.171875,
+      "loss": 0.03998248488642275,
+      "actions": [
+        4,
+        8,
+        7,
+        1
+      ],
+      "success_rate": 98.73417721518987
+    },
+    {
+      "episode": 55,
+      "seed": 2054,
+      "reward": 6.931592036205441,
+      "epsilon": 0.15625,
+      "loss": 0.03746898025274277,
+      "actions": [
+        5,
+        2,
+        0,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 56,
+      "seed": 2055,
+      "reward": 3.6136324767539154,
+      "epsilon": 0.140625,
+      "loss": 0.04618037920445204,
+      "actions": [
+        3,
+        4,
+        8,
+        5
+      ],
+      "success_rate": 96.15384615384616
+    },
+    {
+      "episode": 57,
+      "seed": 2056,
+      "reward": -2.038935747104865,
+      "epsilon": 0.125,
+      "loss": 0.047827768791466954,
+      "actions": [
+        0,
+        11,
+        6,
+        3
+      ],
+      "success_rate": 90.36144578313252
+    },
+    {
+      "episode": 58,
+      "seed": 2057,
+      "reward": 4.2237164698896565,
+      "epsilon": 0.109375,
+      "loss": 0.04294546935707331,
+      "actions": [
+        5,
+        1,
+        0,
+        14
+      ],
+      "success_rate": 97.70114942528735
+    },
+    {
+      "episode": 59,
+      "seed": 2058,
+      "reward": 2.32640844577215,
+      "epsilon": 0.09375,
+      "loss": 0.03869098098948598,
+      "actions": [
+        2,
+        1,
+        8,
+        9
+      ],
+      "success_rate": 95.77464788732394
+    },
+    {
+      "episode": 60,
+      "seed": 2059,
+      "reward": 4.884268999584672,
+      "epsilon": 0.08,
+      "loss": 0.049278741050511596,
+      "actions": [
+        6,
+        3,
+        5,
+        6
+      ],
+      "success_rate": 98.24561403508773
+    },
+    {
+      "episode": 61,
+      "seed": 2060,
+      "reward": 2.9849812684656043,
+      "epsilon": 0.08,
+      "loss": 0.03963029412552714,
+      "actions": [
+        4,
+        0,
+        8,
+        8
+      ],
+      "success_rate": 96.62921348314607
+    },
+    {
+      "episode": 62,
+      "seed": 2061,
+      "reward": 7.174117647058825,
+      "epsilon": 0.08,
+      "loss": 0.030616300646215677,
+      "actions": [
+        3,
+        3,
+        2,
+        0
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 63,
+      "seed": 2062,
+      "reward": 5.900436499148075,
+      "epsilon": 0.08,
+      "loss": 0.042283029202371834,
+      "actions": [
+        1,
+        3,
+        14,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 64,
+      "seed": 2063,
+      "reward": 5.1999717481080765,
+      "epsilon": 0.08,
+      "loss": 0.04483697228133678,
+      "actions": [
+        4,
+        8,
+        3,
+        5
+      ],
+      "success_rate": 98.30508474576271
+    },
+    {
+      "episode": 65,
+      "seed": 2064,
+      "reward": 6.829909905790277,
+      "epsilon": 0.08,
+      "loss": 0.05200644193047827,
+      "actions": [
+        4,
+        1,
+        0,
+        6
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 66,
+      "seed": 2065,
+      "reward": 3.4161538419628945,
+      "epsilon": 0.08,
+      "loss": 0.044824018515646456,
+      "actions": [
+        1,
+        5,
+        9,
+        5
+      ],
+      "success_rate": 96.15384615384616
+    },
+    {
+      "episode": 67,
+      "seed": 2066,
+      "reward": 7.41744444384426,
+      "epsilon": 0.08,
+      "loss": 0.043712303740903735,
+      "actions": [
+        3,
+        0,
+        0,
+        5
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 68,
+      "seed": 2067,
+      "reward": 3.9059756017262814,
+      "epsilon": 0.08,
+      "loss": 0.044913791678845884,
+      "actions": [
+        4,
+        8,
+        0,
+        8
+      ],
+      "success_rate": 97.5609756097561
+    },
+    {
+      "episode": 69,
+      "seed": 2068,
+      "reward": 7.1884791651843125,
+      "epsilon": 0.08,
+      "loss": 0.039118904827369586,
+      "actions": [
+        4,
+        0,
+        1,
+        4
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 70,
+      "seed": 2069,
+      "reward": 5.2449717454561755,
+      "epsilon": 0.08,
+      "loss": 0.049625982716679576,
+      "actions": [
+        11,
+        1,
+        4,
+        4
+      ],
+      "success_rate": 98.30508474576271
+    },
+    {
+      "episode": 71,
+      "seed": 2070,
+      "reward": 7.164434522257319,
+      "epsilon": 0.08,
+      "loss": 0.04906370456923138,
+      "actions": [
+        7,
+        1,
+        0,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 72,
+      "seed": 2071,
+      "reward": 3.5674612379312345,
+      "epsilon": 0.08,
+      "loss": 0.04883113410323858,
+      "actions": [
+        5,
+        0,
+        14,
+        1
+      ],
+      "success_rate": 96.51162790697674
+    },
+    {
+      "episode": 73,
+      "seed": 2072,
+      "reward": 7.564473683622323,
+      "epsilon": 0.08,
+      "loss": 0.04529581560442845,
+      "actions": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 74,
+      "seed": 2073,
+      "reward": 3.663127335588333,
+      "epsilon": 0.08,
+      "loss": 0.045939292199909686,
+      "actions": [
+        1,
+        5,
+        7,
+        7
+      ],
+      "success_rate": 96.62921348314607
+    },
+    {
+      "episode": 75,
+      "seed": 2074,
+      "reward": 7.039999998065715,
+      "epsilon": 0.08,
+      "loss": 0.04452503824399577,
+      "actions": [
+        3,
+        4,
+        0,
+        2
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 76,
+      "seed": 2075,
+      "reward": 2.9726255645419224,
+      "epsilon": 0.08,
+      "loss": 0.060576149821281434,
+      "actions": [
+        5,
+        2,
+        11,
+        2
+      ],
+      "success_rate": 95.89041095890411
+    },
+    {
+      "episode": 77,
+      "seed": 2076,
+      "reward": 7.411568626592702,
+      "epsilon": 0.08,
+      "loss": 0.04646637476980686,
+      "actions": [
+        2,
+        2,
+        0,
+        3
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 78,
+      "seed": 2077,
+      "reward": 6.301306813863868,
+      "epsilon": 0.08,
+      "loss": 0.05929213669151068,
+      "actions": [
+        2,
+        6,
+        0,
+        8
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 79,
+      "seed": 2078,
+      "reward": 7.349601988946991,
+      "epsilon": 0.08,
+      "loss": 0.058839432067341275,
+      "actions": [
+        3,
+        0,
+        0,
+        6
+      ],
+      "success_rate": 100.0
+    },
+    {
+      "episode": 80,
+      "seed": 2079,
+      "reward": 6.532475486863406,
+      "epsilon": 0.08,
+      "loss": 0.05197523736084501,
+      "actions": [
+        4,
+        1,
+        6,
+        1
+      ],
+      "success_rate": 100.0
+    }
+  ],
+  "training_seed": 2026,
+  "torch_version": "2.7.1+cpu"
+}

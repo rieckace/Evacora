@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu; sys_platform != "darwin"
+torch==2.7.1; sys_platform == "darwin"
+torch-geometric==2.6.1
+gymnasium==1.4.0
+networkx==3.7
+numpy==2.3.5
+fastapi==0.141.1
+pydantic==2.13.4
+uvicorn[standard]==0.52.1
+psycopg[binary]==3.3.11
+pytest==9.2.0
+httpx==0.28.1

@@ -1,0 +1,23 @@
+GCN 1 validation MAE 0.05699
+GCN 2 validation MAE 0.04716
+GCN 3 validation MAE 0.04456
+GCN 4 validation MAE 0.04114
+GCN 5 validation MAE 0.03992
+GCN 6 validation MAE 0.03656
+GCN 7 validation MAE 0.03748
+GCN 8 validation MAE 0.03494
+GCN 9 validation MAE 0.03357
+GCN 10 validation MAE 0.0325
+GCN 11 validation MAE 0.03506
+GCN 12 validation MAE 0.03014
+DDQN 10 reward 7.585
+DDQN 20 reward 3.877
+DDQN 30 reward 2.533
+DDQN 40 reward 5.669
+DDQN 50 reward 5.416
+DDQN 60 reward 4.884
+DDQN 70 reward 5.245
+DDQN 80 reward 6.532
+TEST {'mae': 0.030964067205786705, 'persistence_mae': 0.026677558198571205, 'congested_node_mae': 0.2319122850894928, 'walkable_nodes': 50192}
+
+Final evaluation was re-executed after aligning DDQN inference decision timing with the training environment. See benchmark-recheck.log and benchmark.json.

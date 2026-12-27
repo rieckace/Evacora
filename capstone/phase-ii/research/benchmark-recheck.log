@@ -1,0 +1,55 @@
+Benchmark campus
+Benchmark hospital
+Benchmark office
+[
+  {
+    "policy": "shortest",
+    "runs": 24,
+    "fully_completed": 8,
+    "success_rate": 93.95833333333333,
+    "mean_exposure": 5.117476854175523,
+    "mean_wait": 12.478645833333333,
+    "mean_completion_ticks": 58.875,
+    "mean_wall_ms": 41.985412416667124
+  },
+  {
+    "policy": "risk",
+    "runs": 24,
+    "fully_completed": 8,
+    "success_rate": 94.0625,
+    "mean_exposure": 4.6403501194494305,
+    "mean_wait": 12.526041666666666,
+    "mean_completion_ticks": 78.25,
+    "mean_wall_ms": 47.14283779166806
+  },
+  {
+    "policy": "adaptive",
+    "runs": 24,
+    "fully_completed": 8,
+    "success_rate": 96.92708333333333,
+    "mean_exposure": 2.576620373632371,
+    "mean_wait": 8.227083333333335,
+    "mean_completion_ticks": 65.25,
+    "mean_wall_ms": 46.88380354165863
+  },
+  {
+    "policy": "gcn",
+    "runs": 24,
+    "fully_completed": 9,
+    "success_rate": 97.91666666666667,
+    "mean_exposure": 1.8907407440516788,
+    "mean_wait": 7.255729166666666,
+    "mean_completion_ticks": 62.55555555555556,
+    "mean_wall_ms": 161.18784950000276
+  },
+  {
+    "policy": "ddqn",
+    "runs": 24,
+    "fully_completed": 8,
+    "success_rate": 97.70833333333333,
+    "mean_exposure": 2.1020978040391736,
+    "mean_wait": 7.438020833333334,
+    "mean_completion_ticks": 53.0,
+    "mean_wall_ms": 198.16666391666377
+  }
+]
